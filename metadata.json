@@ -1,0 +1,6 @@
+{
+  "name": "DeadZone",
+  "description": "Offline 2D top-down zombie survival game with twin-stick controls, dynamic day/night flashlight lighting, stealth sound radius, crafting, base building, and encrypted local saves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">DeadZone</string>
+    <string name="game_title">DEADZONE: ПОСЛЕДНИЙ ОЧАГ</string>
+    <string name="menu_continue">Продолжить выживание</string>
+    <string name="menu_new_game">Новая игра</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="hud_hp">HP</string>
+    <string name="hud_stamina">STM</string>
+    <string name="hud_hunger">ЕДА</string>
+    <string name="hud_thirst">ВОДА</string>
+    <string name="hud_battery">ФОН</string>
+    <string name="action_interact">ОБЫСК</string>
+    <string name="action_reload">ПЕРЕЗАР.</string>
+    <string name="action_dodge">ПЕРЕКАТ</string>
+    <string name="action_stealth">СТЕЛС</string>
+    <string name="action_flashlight">СВЕТ</string>
+    <string name="inventory_title">РЮКЗАК И КРАФТ</string>
+    <string name="settings_title">НАСТРОЙКИ</string>
+</resources>
